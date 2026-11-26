@@ -1,15 +1,22 @@
 #ifndef PASSENGER_H
 #define PASSENGER_H
 
-#include<string>
+#include <string>
 using namespace std;
 
-class Passanger
+class Passenger
 {
-    private:
+private:
     string name;
     string passengerID;
     string travelClass;
     double allowedWeight;
+
+public:
+    Passenger(string n, string id, string cls, double weight);
+
+    void display();
+    double getAllowedWeight();
 };
+
 #endif
