@@ -1,6 +1,8 @@
 #ifndef PASSENGER_H
 #define PASSENGER_H
 
+class Baggage;
+
 #include <string>
 using namespace std;
 
@@ -11,6 +13,7 @@ private:
     string passengerID;
     string travelClass;
     double allowedWeight;
+friend double computeExcessFee(Passenger&, Baggage&);
 
 public:
     Passenger(string n, string id, string cls, double weight);
