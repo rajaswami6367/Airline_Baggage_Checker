@@ -20,6 +20,9 @@ public:
 
     void display();
     double getAllowedWeight();
+    Passenger& setName(string n);
+Passenger& setClass(string cls);
+Passenger& setAllowance(double weight);
 };
 
 #endif

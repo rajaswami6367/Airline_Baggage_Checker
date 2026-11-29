@@ -21,3 +21,20 @@ double Passenger::getAllowedWeight()
 {
     return allowedWeight;
 }
+    Passenger& Passenger::setName(string n)
+{
+    name = n;
+    return *this;
+}
+
+Passenger& Passenger::setClass(string cls)
+{
+    travelClass = cls;
+    return *this;
+}
+
+Passenger& Passenger::setAllowance(double weight)
+{
+    allowedWeight = weight;
+    return *this;
+}

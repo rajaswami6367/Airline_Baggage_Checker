@@ -33,6 +33,7 @@ int main()
     cin >> weight;
 
     Passenger p1(name, id, travelClass, weight);
+    p1.setName(name).setClass(travelClass).setAllowance(weight);
     p1.display();
 
     cout << "\nEnter Baggage Weight: ";
