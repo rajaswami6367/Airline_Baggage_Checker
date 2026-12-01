@@ -19,7 +19,9 @@ Technologies Used
 - Object-Oriented Programming (OOP)
 - Header Files
 - Classes and Objects
-- Functions
+- Friend Functions
+- Constructor
+- this Pointer
 
 Fee Calculation
 
